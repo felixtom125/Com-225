@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>student greeting system</title>
+</head>
+
+<body>
+  
+<body>
+
+<div class="container">
+  <h2>My Greeting System</h2>
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button onclick="greetStudent()">Greet </button>
+  <div id="message"></div>
+</div>
+
+<script>
+  function greetStudent() {
+    var name = document.getElementById("nameInput").value;
+    if (name.trim() !== "") {
+      document.getElementById("message").textContent = "welcome," + name + "!";
+    } else {
+      document.getElementById("message").textContent = "Please enter your name.";
+    }
+  }
+</script>
+
+</body>
+</html>
